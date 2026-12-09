@@ -16,6 +16,7 @@ Interaktywna przeglądarka budżetu Gminy Miejskiej Kraków. Zestawia uchwałę 
 - trafność prognoz WPF 2019–2026: prognozy z kolejnych uchwał WPF na tle wykonania;
 - opinie zewnętrzne (RIO, S&P, komisje RMK) w „Najważniejszych wnioskach” oraz plan pierwotny Krakowa od 2016 r.;
 - rejestr opinii zewnętrznych (RIO, S&P, komisje RMK) i plan pierwotny Krakowa wg działów 2016–2027;
+- majątek i spółki: bilans skonsolidowany 2018–2025, mienie komunalne, wartość udziałów, dywidendy i wkłady;
 - struktura długu 18 miast wojewódzkich (Rb-Z): obligacje, kredyty, wierzyciele zagraniczni, dług na mieszkańca;
 - zestawienia umów UMK (2014–2026) i 13 jednostek miejskich (2023–2026) z wykazów BIP – bez danych osób fizycznych;
 - porównanie regulaminów wynagradzania urzędników Krakowa, Łodzi, Poznania i Rzeszowa;
