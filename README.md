@@ -23,7 +23,7 @@ Interaktywna przeglądarka budżetu Gminy Miejskiej Kraków. Zestawia uchwałę 
 - projekty budżetów na 2027 r. Krakowa i sześciu miast (Wrocław, Poznań, Gdańsk, Łódź, Katowice, Rzeszów);
 - porównania budżetów: dowolne miasto, rok i wariant (plan, plan po zmianach, wykonanie, projekt);
 - jednostki pogrupowane na rodzaje: komórki UMK, miejskie jednostki organizacyjne, oświata, kultura, pomoc społeczna i inne;
-- budżet 2025 (uchwała XVII/391/24 i plan na 31.12.2025) jako trzeci rok w tabelach wydatków, dochodów, jednostek i inwestycji;
+- budżety 2024 i 2025 (uchwały i plany na koniec roku) obok 2026–2027 w tabelach wydatków, dochodów, jednostek i inwestycji – wybór lat 2026–2027, 2025–2027 lub 2024–2027;
 - pełne uchwały budżetowe 2016–2024: grupy wydatków, finansowanie deficytu, rozdziały, jednostki i zadania inwestycyjne;
 - wykonanie planów finansowych szpitali miejskich i instytucji kultury za 2025 r.;
 - zamówienia publiczne Urzędu Miasta 2011–2025 i pomoc publiczna 2024–2025 (tylko liczby zbiorcze, bez nazw beneficjentów);
