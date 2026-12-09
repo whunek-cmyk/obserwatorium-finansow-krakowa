@@ -1,6 +1,6 @@
-# Analizator budżetu Krakowa 2026–2027
+# Obserwatorium finansów Krakowa
 
-Interaktywna przeglądarka wydatków i dochodów Gminy Miejskiej Kraków. Zestawia uchwałę budżetową na 2026 r., plan na 30.09.2026 i projekt budżetu na 2027 r. Strona działa w przeglądarce bez instalacji i bez serwera: wszystkie dane są zapisane w pliku `index.html`.
+Interaktywna przeglądarka budżetu Gminy Miejskiej Kraków (wcześniej: „Analizator budżetu Krakowa 2026–2027”). Zestawia uchwałę budżetową na 2026 r., plan na 30.09.2026 i projekt budżetu na 2027 r. Strona działa w przeglądarce bez instalacji i bez serwera: wszystkie dane są zapisane w pliku `index.html`.
 
 **Strona:** https://whunek-cmyk.github.io/analizator-budzetu-krakow/
 
@@ -8,7 +8,13 @@ Interaktywna przeglądarka wydatków i dochodów Gminy Miejskiej Kraków. Zestaw
 - wydatki według jednostek i zadań (Tabela nr 5): wydatki rzeczowe, koszty etatów, ogółem;
 - porównanie: uchwała 2026, plan na 30.09.2026, projekt 2027;
 - zakładkę „Wynagrodzenia UMK” 2025–2027: wynagrodzenia, „13-tka”, składki, nagrody i pozostałe elementy;
-- porównanie z innymi miastami wojewódzkimi (dane MF i uchwały budżetowe).
+- porównanie z innymi miastami wojewódzkimi (dane MF i uchwały budżetowe);
+- stronę „Najważniejsze wnioski”: analizy, uwagi i sugestie z liczbami wyliczanymi z danych;
+- poprawki radnych do projektu budżetu 2027 (29 poprawek finansowych, 59,98 mln zł) i ich skutek dla budżetu;
+- porównania budżetów: dowolne miasto, rok i wariant (plan, plan po zmianach, wykonanie, projekt);
+- jednostki pogrupowane na rodzaje: komórki UMK, miejskie jednostki organizacyjne, oświata, kultura, pomoc społeczna i inne;
+- eksport tabel do Excela (.xlsx) lub CSV, pakiet danych w jednym pliku Excel i wykresy do PNG;
+- instrukcję obsługi.
 
 ## Źródła
 - BIP Miasta Krakowa (www.bip.krakow.pl): uchwała budżetowa na 2026 r., projekt budżetu na 2027 r. wraz z drukami RMK i autopoprawkami, informacje o wykonaniu budżetu.
@@ -21,6 +27,7 @@ Linki do konkretnych dokumentów są podane w samym analizatorze.
 - W projekcie 2027 koszty etatów Urzędu Miasta Krakowa przeniesiono z budżetów wydziałów do jednej pozycji: „Koszty utrzymania etatów UMK”, 632,7 mln zł. Dlatego wiele wydziałów pokazuje w 2027 r. znacznie niższe wydatki. To nie oznacza likwidacji tych wydziałów.
 - Analizator ma trzy widoki etatów UMK w 2027 r.: „porównywalnie”, w którym pula jest pokazana osobno, „jak w projekcie” oraz „szacunek”, w którym pula jest rozdzielona na jednostki według struktury z 2026 r. Ten ostatni widok to **szacunek autora**, a nie dane urzędowe.
 - Podział wynagrodzeń 2027 na składniki jest **szacunkiem** opartym na strukturze wykonania 2025–2026 (Rb-28S). Projekt budżetu podaje tylko łączną kwotę.
+- Poprawki radnych przepisano ręcznie ze skanów formularzy z 7–8.12.2026 i sprawdzono z sumami formularzy. Pozostałe zakładki pokazują projekt 2027 bez poprawek.
 - Opracowanie ma charakter analityczny i nie jest publikacją Urzędu Miasta Krakowa.
 
 Stan danych: 9 grudnia 2026 r.
