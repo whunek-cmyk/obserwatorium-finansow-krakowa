@@ -24,6 +24,7 @@ Interaktywna przeglądarka budżetu Gminy Miejskiej Kraków. Zestawia uchwałę 
 - porównania budżetów: dowolne miasto, rok i wariant (plan, plan po zmianach, wykonanie, projekt);
 - jednostki pogrupowane na rodzaje: komórki UMK, miejskie jednostki organizacyjne, oświata, kultura, pomoc społeczna i inne;
 - anonimowy licznik wizyt i odwiedzanych zakładek (Arkusz Google; bez ciasteczek, IP i identyfikatora, respektuje Do Not Track);
+- zakładka „Twoje pieniądze”: kalkulator udziału w PIT, budżet „ze 100 zł”, dług na mieszkańca; najważniejsze liczby na start; wachlarz prognoz WPF; urząd w liczbach; tezy instytucji z wykresami;
 - deklaracja dostępności na dole każdej strony (WCAG 2.1 AA – stan: częściowo zgodna, z listą niezgodności);
 - motyw jasny (dzienny), ciemny (nocny) i wysoki kontrast; panel „Dostępność” (rozmiar tekstu, podkreślanie linków, większe odstępy, wyłączenie animacji); dostępność zgodna z WCAG 2.1 AA (kontrast, obsługa klawiaturą, opisy wykresów);
 - wykonanie budżetów 2024 i 2025 wg działów, dochodów, jednostek i zadań inwestycyjnych (sprawozdania roczne); etaty i koszty płac UMK 2010–2025; dochody i wydatki na mieszkańca 2025–2027 w 7 miastach;
