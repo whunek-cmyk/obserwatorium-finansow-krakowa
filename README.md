@@ -15,6 +15,7 @@ Interaktywna przeglądarka budżetu Gminy Miejskiej Kraków. Zestawia uchwałę 
 - dług Krakowa 2010–2027, koszt jego obsługi, struktura długu, WPF 2021–2030 oraz plan z 1 stycznia a wykonanie 2021–2025;
 - trafność prognoz WPF 2019–2026: prognozy z kolejnych uchwał WPF na tle wykonania;
 - opinie zewnętrzne (RIO, S&P, komisje RMK) w „Najważniejszych wnioskach” oraz plan pierwotny Krakowa od 2016 r.;
+- rejestr opinii zewnętrznych (RIO, S&P, komisje RMK) i plan pierwotny Krakowa wg działów 2016–2027;
 - struktura długu 18 miast wojewódzkich (Rb-Z): obligacje, kredyty, wierzyciele zagraniczni, dług na mieszkańca;
 - zestawienia umów UMK (2014–2026) i 13 jednostek miejskich (2023–2026) z wykazów BIP – bez danych osób fizycznych;
 - porównanie regulaminów wynagradzania urzędników Krakowa, Łodzi, Poznania i Rzeszowa;
