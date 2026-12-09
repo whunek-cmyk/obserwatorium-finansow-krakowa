@@ -13,6 +13,9 @@ Interaktywna przeglądarka budżetu Gminy Miejskiej Kraków. Zestawia uchwałę 
 - poprawki radnych do projektu budżetu 2027 (29 poprawek finansowych, 59,98 mln zł) i ich skutek dla budżetu;
 - wykonanie budżetu: sprawozdanie za 2025 r. (jednostki, zadania, ranking wykonania inwestycji) i wykonanie narastająco miesiąc po miesiącu 2024–2026;
 - dług Krakowa 2010–2027, koszt jego obsługi, struktura długu, WPF 2021–2030 oraz plan z 1 stycznia a wykonanie 2021–2025;
+- struktura długu 18 miast wojewódzkich (Rb-Z): obligacje, kredyty, wierzyciele zagraniczni, dług na mieszkańca;
+- zestawienia umów UMK (2014–2026) i 13 jednostek miejskich (2023–2026) z wykazów BIP – bez danych osób fizycznych;
+- porównanie regulaminów wynagradzania urzędników Krakowa, Łodzi, Poznania i Rzeszowa;
 - projekty budżetów na 2027 r. Krakowa i sześciu miast (Wrocław, Poznań, Gdańsk, Łódź, Katowice, Rzeszów);
 - porównania budżetów: dowolne miasto, rok i wariant (plan, plan po zmianach, wykonanie, projekt);
 - jednostki pogrupowane na rodzaje: komórki UMK, miejskie jednostki organizacyjne, oświata, kultura, pomoc społeczna i inne;
