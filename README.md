@@ -2,7 +2,7 @@
 
 Interaktywna przeglądarka budżetu Gminy Miejskiej Kraków (wcześniej: „Analizator budżetu Krakowa 2026–2027”). Zestawia uchwałę budżetową na 2026 r., plan na 30.09.2026 i projekt budżetu na 2027 r. Strona działa w przeglądarce bez instalacji i bez serwera: wszystkie dane są zapisane w pliku `index.html`.
 
-**Strona:** https://whunek-cmyk.github.io/analizator-budzetu-krakow/
+**Strona:** https://whunek-cmyk.github.io/obserwatorium-finansow-krakowa/
 
 ## Co zawiera
 - wydatki według jednostek i zadań (Tabela nr 5): wydatki rzeczowe, koszty etatów, ogółem;
