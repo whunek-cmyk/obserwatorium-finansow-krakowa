@@ -46,6 +46,7 @@ Linki do konkretnych dokumentów są podane w samym analizatorze.
 ## Zastrzeżenia
 - W projekcie 2027 koszty etatów Urzędu Miasta Krakowa przeniesiono z budżetów wydziałów do jednej pozycji: „Koszty utrzymania etatów UMK”, 632,7 mln zł. Dlatego wiele wydziałów pokazuje w 2027 r. znacznie niższe wydatki. To nie oznacza likwidacji tych wydziałów.
 - Analizator ma trzy widoki etatów UMK w 2027 r.: „porównywalnie”, w którym pula jest pokazana osobno, „jak w projekcie” oraz „szacunek”, w którym pula jest rozdzielona na jednostki według struktury z 2026 r. Ten ostatni widok to **szacunek autora**, a nie dane urzędowe.
+- Dane z odpowiedzi Prezydenta na interpelacje radnych (zakładka „Pytania radnych o finanse” i karty w zakładkach Podatki, Dochody, Wynagrodzenia, Majątek, Inwestycje) przepisano z PDF opublikowanych w BIP – to informacje urzędu, nie dane sprawozdawcze.
 - Podział wynagrodzeń 2027 na składniki jest **szacunkiem** opartym na strukturze wykonania 2025–2026 (Rb-28S). Projekt budżetu podaje tylko łączną kwotę.
 - Poprawki radnych przepisano ręcznie ze skanów formularzy z 7–8.12.2026 i sprawdzono z sumami formularzy. Pozostałe zakładki pokazują projekt 2027 bez poprawek.
 - Opracowanie ma charakter analityczny i nie jest publikacją Urzędu Miasta Krakowa.
