@@ -48,7 +48,7 @@ Linki do konkretnych dokumentów są podane w samym analizatorze.
 - Analizator ma trzy widoki etatów UMK w 2027 r.: „porównywalnie”, w którym pula jest pokazana osobno, „jak w projekcie” oraz „szacunek”, w którym pula jest rozdzielona na jednostki według struktury z 2026 r. Ten ostatni widok to **szacunek autora**, a nie dane urzędowe.
 - Dane z odpowiedzi Prezydenta na interpelacje radnych (zakładka „Pytania radnych o finanse” i karty w zakładkach Podatki, Dochody, Wynagrodzenia, Majątek, Inwestycje) przepisano z PDF opublikowanych w BIP – to informacje urzędu, nie dane sprawozdawcze.
 - Podział wynagrodzeń 2027 na składniki jest **szacunkiem** opartym na strukturze wykonania 2025–2026 (Rb-28S). Projekt budżetu podaje tylko łączną kwotę.
-- Poprawki radnych przepisano ręcznie ze skanów formularzy z 7–8.12.2026 i sprawdzono z sumami formularzy. Pozostałe zakładki pokazują projekt 2027 bez poprawek i bez autopoprawki z 15.12.2026; zostaną zastąpione uchwałą budżetową po jej publikacji.
+- Poprawki radnych przepisano ręcznie ze skanów formularzy z 7–8.12.2026 i sprawdzono z sumami formularzy. Pozostałe zakładki pokazują projekt 2027 z autopoprawką Prezydenta z 15.12.2026 (WPF – z autopoprawką z 14.12.2026), bez poprawek radnych; po uchwaleniu zostaną zastąpione uchwałą budżetową.
 - Opracowanie ma charakter analityczny i nie jest publikacją Urzędu Miasta Krakowa.
 
-Stan danych: budżet i WPF – 9 grudnia 2026 r.; opinie RIO i komisji, poprawki radnych, autopoprawka i interpelacje – 16 grudnia 2026 r.
+Stan danych: 16 grudnia 2026 r. (projekt 2027 z autopoprawkami, opinie RIO i komisji, poprawki radnych, interpelacje); plan 2026 po zmianach – stan na 23.11.2026.
