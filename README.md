@@ -10,11 +10,11 @@ Interaktywna przeglądarka budżetu Gminy Miejskiej Kraków. Zestawia uchwałę 
 - zakładkę „Wynagrodzenia UMK” 2025–2027: wynagrodzenia, „13-tka”, składki, nagrody i pozostałe elementy;
 - porównanie z innymi miastami wojewódzkimi (dane MF i uchwały budżetowe);
 - stronę „Najważniejsze wnioski”: analizy, uwagi i sugestie z liczbami wyliczanymi z danych;
-- poprawki radnych do projektu budżetu 2027 (29 poprawek finansowych, 59,98 mln zł) i ich skutek dla budżetu;
+- poprawki radnych do projektu budżetu 2027 (26 poprawek finansowych, 57,76 mln zł, po wycofaniu 3 poprawek), opinia Komisji Budżetowej przy każdej poprawce, autopoprawka Prezydenta z 15.12.2026 i skutek poprawek dla budżetu;
 - wykonanie budżetu: sprawozdanie za 2025 r. (jednostki, zadania, ranking wykonania inwestycji) i wykonanie narastająco miesiąc po miesiącu 2024–2026;
 - dług Krakowa 2010–2027, koszt jego obsługi, struktura długu, WPF 2021–2030 oraz plan z 1 stycznia a wykonanie 2021–2025;
 - trafność prognoz WPF 2019–2026: prognozy z kolejnych uchwał WPF na tle wykonania;
-- opinie zewnętrzne (RIO, S&P, komisje RMK) w „Najważniejszych wnioskach” oraz plan pierwotny Krakowa od 2016 r.;
+- opinie zewnętrzne (RIO – w tym opinie z 10.12.2026 o projekcie budżetu i WPF na 2027 r., S&P, komisje RMK) w „Najważniejszych wnioskach” oraz plan pierwotny Krakowa od 2016 r.;
 - rejestr opinii zewnętrznych (RIO, S&P, komisje RMK) i plan pierwotny Krakowa wg działów 2016–2027;
 - majątek i spółki: bilans skonsolidowany 2018–2025, mienie komunalne, wartość udziałów, dywidendy i wkłady;
 - struktura długu 18 miast wojewódzkich (Rb-Z): obligacje, kredyty, wierzyciele zagraniczni, dług na mieszkańca;
@@ -48,7 +48,7 @@ Linki do konkretnych dokumentów są podane w samym analizatorze.
 - Analizator ma trzy widoki etatów UMK w 2027 r.: „porównywalnie”, w którym pula jest pokazana osobno, „jak w projekcie” oraz „szacunek”, w którym pula jest rozdzielona na jednostki według struktury z 2026 r. Ten ostatni widok to **szacunek autora**, a nie dane urzędowe.
 - Dane z odpowiedzi Prezydenta na interpelacje radnych (zakładka „Pytania radnych o finanse” i karty w zakładkach Podatki, Dochody, Wynagrodzenia, Majątek, Inwestycje) przepisano z PDF opublikowanych w BIP – to informacje urzędu, nie dane sprawozdawcze.
 - Podział wynagrodzeń 2027 na składniki jest **szacunkiem** opartym na strukturze wykonania 2025–2026 (Rb-28S). Projekt budżetu podaje tylko łączną kwotę.
-- Poprawki radnych przepisano ręcznie ze skanów formularzy z 7–8.12.2026 i sprawdzono z sumami formularzy. Pozostałe zakładki pokazują projekt 2027 bez poprawek.
+- Poprawki radnych przepisano ręcznie ze skanów formularzy z 7–8.12.2026 i sprawdzono z sumami formularzy. Pozostałe zakładki pokazują projekt 2027 bez poprawek i bez autopoprawki z 15.12.2026; zostaną zastąpione uchwałą budżetową po jej publikacji.
 - Opracowanie ma charakter analityczny i nie jest publikacją Urzędu Miasta Krakowa.
 
-Stan danych: 9 grudnia 2026 r.
+Stan danych: budżet i WPF – 9 grudnia 2026 r.; opinie RIO i komisji, poprawki radnych, autopoprawka i interpelacje – 16 grudnia 2026 r.
